@@ -490,7 +490,7 @@
     "notifications_sent": 729,
     "new_giveaways_detected": 306,
     "claim_reports": 0,
-    "near_expiry_alerts_sent": 534,
+    "near_expiry_alerts_sent": 537,
     "digest_messages_sent": 0,
     "last_boot_ok": true
   },
@@ -719,6 +719,7 @@
     "3827",
     "3828",
     "3829",
+    "3830",
     "3831",
     "3834",
     "3837",
