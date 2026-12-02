@@ -419,7 +419,8 @@
     "3862",
     "3863",
     "3864",
-    "3865"
+    "3865",
+    "3866"
   ],
   "telegram_offset": 661773857,
   "subscribers": {
@@ -498,10 +499,10 @@
   "claims": {},
   "clicks": {},
   "stats": {
-    "notifications_sent": 762,
-    "new_giveaways_detected": 317,
+    "notifications_sent": 765,
+    "new_giveaways_detected": 318,
     "claim_reports": 0,
-    "near_expiry_alerts_sent": 543,
+    "near_expiry_alerts_sent": 549,
     "digest_messages_sent": 0,
     "last_boot_ok": true
   },
@@ -746,8 +747,10 @@
     "3847",
     "3848",
     "3850",
+    "3852",
     "3859",
-    "3860"
+    "3860",
+    "3865"
   ],
   "digest_seen_ids": [
     "5",
@@ -1168,7 +1171,8 @@
     "3862",
     "3863",
     "3864",
-    "3865"
+    "3865",
+    "3866"
   ],
   "runtime": {
     "bot_username": "infernohell1bot",
