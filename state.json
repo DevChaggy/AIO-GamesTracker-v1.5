@@ -534,7 +534,7 @@
     "notifications_sent": 861,
     "new_giveaways_detected": 350,
     "claim_reports": 0,
-    "near_expiry_alerts_sent": 573,
+    "near_expiry_alerts_sent": 582,
     "digest_messages_sent": 0,
     "last_boot_ok": true
   },
@@ -564,6 +564,7 @@
     "2386",
     "2478",
     "2855",
+    "2994",
     "2998",
     "3029",
     "3096",
@@ -790,7 +791,9 @@
     "3867",
     "3879",
     "3880",
-    "3888"
+    "3888",
+    "3895",
+    "3897"
   ],
   "digest_seen_ids": [
     "5",
