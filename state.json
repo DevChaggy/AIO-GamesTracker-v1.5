@@ -556,7 +556,7 @@
     "notifications_sent": 927,
     "new_giveaways_detected": 372,
     "claim_reports": 0,
-    "near_expiry_alerts_sent": 612,
+    "near_expiry_alerts_sent": 615,
     "digest_messages_sent": 0,
     "last_boot_ok": true
   },
@@ -591,6 +591,7 @@
     "3029",
     "3096",
     "3100",
+    "3183",
     "3304",
     "3312",
     "3338",
